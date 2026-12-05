@@ -10,7 +10,7 @@ Mod de **Fabric para Minecraft 26.3** con 9 minijuegos pensados para grabar vide
 
 1. Instala **Fabric Loader 0.20.1** (o más nuevo) para Minecraft **26.3**.
 2. Copia en la carpeta `mods`:
-   - `tukigames-1.1.0.jar`
+   - `tukigames-1.1.0.jar` (está en [Releases](https://github.com/ItsTuki/TukiGames/releases) y en la carpeta [`builds/`](builds/))
    - [Fabric API](https://modrinth.com/mod/fabric-api) `0.167.0+26.3` (o más nuevo)
 3. **Todos** los jugadores necesitan el mod, porque tiene ítems, bloques, mobs y un menú propios. Sirve en un servidor dedicado, en un mundo LAN o en un singleplayer.
 
