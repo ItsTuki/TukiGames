@@ -1,0 +1,9 @@
+{
+	"schemaVersion": 1,
+	"id": "tukigames_smoketest",
+	"version": "1.0.0",
+	"name": "TukiGames Smoke Test",
+	"environment": "server",
+	"entrypoints": { "main": ["cl.itstuki.tukigames.smoketest.SmokeTest"] },
+	"depends": { "tukigames": "*" }
+}

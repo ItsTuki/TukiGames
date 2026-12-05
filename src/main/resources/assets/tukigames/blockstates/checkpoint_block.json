@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "tukigames:block/checkpoint_block"
+    }
+  }
+}

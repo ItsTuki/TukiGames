@@ -1,0 +1,44 @@
+{
+  "chicken_scream": {
+    "subtitle": "subtitles.tukigames.chicken_scream",
+    "sounds": [
+      "tukigames:chicken_scream"
+    ]
+  },
+  "watcher_ambient": {
+    "subtitle": "subtitles.tukigames.watcher_ambient",
+    "sounds": [
+      "tukigames:watcher_ambient"
+    ]
+  },
+  "watcher_vanish": {
+    "subtitle": "subtitles.tukigames.watcher_vanish",
+    "sounds": [
+      "tukigames:watcher_vanish"
+    ]
+  },
+  "glitch": {
+    "subtitle": "subtitles.tukigames.glitch",
+    "sounds": [
+      "tukigames:glitch"
+    ]
+  },
+  "bonk": {
+    "subtitle": "subtitles.tukigames.bonk",
+    "sounds": [
+      "tukigames:bonk"
+    ]
+  },
+  "revolver_shot": {
+    "subtitle": "subtitles.tukigames.revolver_shot",
+    "sounds": [
+      "tukigames:revolver_shot"
+    ]
+  },
+  "correct": {
+    "subtitle": "subtitles.tukigames.correct",
+    "sounds": [
+      "tukigames:correct"
+    ]
+  }
+}

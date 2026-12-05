@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "tukigames",
+	"version": "${version}",
+	"name": "TukiGames",
+	"description": "Minijuegos para videos: TNT Run, Sumo, Parkour, Escondite, Adivina la palabra, Build Battle, Murder Mystery, Adivina el bloque y Adivina el mod. Incluye mobs y objetos propios.",
+	"authors": [
+		"ItsTuki"
+	],
+	"contact": {
+		"homepage": "https://itstuki.cl"
+	},
+	"license": "All-Rights-Reserved",
+	"icon": "assets/tukigames/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"cl.itstuki.tukigames.TukiGames"
+		],
+		"client": [
+			"cl.itstuki.tukigames.client.TukiGamesClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
