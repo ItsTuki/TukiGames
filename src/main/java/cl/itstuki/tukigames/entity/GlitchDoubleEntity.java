@@ -132,6 +132,9 @@ public class GlitchDoubleEntity extends PathfinderMob {
 
 	@Override
 	public boolean hurtServer(ServerLevel level, DamageSource source, float damage) {
+		if (source.is(net.minecraft.tags.DamageTypeTags.BYPASSES_INVULNERABILITY)) {
+			return super.hurtServer(level, source, damage);
+		}
 		if (source.getEntity() instanceof Player) {
 			glitchAway(level);
 			return true;

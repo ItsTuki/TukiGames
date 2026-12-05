@@ -87,7 +87,18 @@ public final class GameCommands {
 	}
 
 	private static int start(CommandContext<CommandSourceStack> c, String id, int param) throws CommandSyntaxException {
-		ServerPlayer host = c.getSource().getPlayerOrException();
+		// Desde un jugador: él es el anfitrión. Desde la consola o un bloque de comandos: el jugador más cercano.
+		ServerPlayer host = c.getSource().getPlayer();
+		if (host == null) {
+			var pos = c.getSource().getPosition();
+			host = c.getSource().getLevel().players().stream()
+				.min(java.util.Comparator.comparingDouble(p -> p.distanceToSqr(pos)))
+				.orElse(null);
+		}
+		if (host == null) {
+			c.getSource().sendFailure(Fx.prefixed(Component.literal("No hay jugadores conectados para iniciar la partida.")));
+			return 0;
+		}
 		String error = GameManager.get(c.getSource().getServer()).start(id.toLowerCase(java.util.Locale.ROOT), host, param);
 		if (error != null) {
 			c.getSource().sendFailure(Fx.prefixed(Component.literal(error)));

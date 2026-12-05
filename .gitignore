@@ -42,3 +42,4 @@ replay_*.log
 # pruebas
 run-smoke/
 run/
+run-clienttest/

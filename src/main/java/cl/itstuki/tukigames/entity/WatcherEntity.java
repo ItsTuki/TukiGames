@@ -144,6 +144,10 @@ public class WatcherEntity extends PathfinderMob {
 
 	@Override
 	public boolean hurtServer(ServerLevel level, DamageSource source, float damage) {
+		// /kill y el vacío siempre funcionan.
+		if (source.is(net.minecraft.tags.DamageTypeTags.BYPASSES_INVULNERABILITY)) {
+			return super.hurtServer(level, source, damage);
+		}
 		if (source.getEntity() instanceof Player p && p.getAbilities().instabuild) {
 			return super.hurtServer(level, source, 1000F);
 		}

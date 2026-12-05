@@ -16,6 +16,7 @@ sourceSets {
 		compileClasspath += main.compileClasspath + main.output
 		runtimeClasspath += main.runtimeClasspath + main.output
 	}
+	clienttest
 }
 
 loom {
@@ -29,6 +30,9 @@ loom {
 		"tukigames_smoketest" {
 			sourceSet sourceSets.smoketest
 		}
+		"tukigames_clienttest" {
+			sourceSet sourceSets.clienttest
+		}
 	}
 
 	runs {
@@ -39,8 +43,21 @@ loom {
 			source sourceSets.smoketest
 			runDir = "run-smoke"
 		}
+		// Prueba del cliente: abre el juego, spawnea los mobs, se pone los trajes, abre el menú y saca capturas.
+		clientGameTest {
+			client()
+			name = "Client Game Test"
+			source sourceSets.clienttest
+			runDir = "run-clienttest"
+			vmArg "-Dfabric.client.gametest"
+			vmArg "-Dfabric.client.gametest.disableNetworkSynchronizer=true"
+		}
 	}
 }
+
+// El source set "client" lo crea Loom, así que la prueba de cliente se conecta después del bloque loom.
+sourceSets.clienttest.compileClasspath += sourceSets.main.compileClasspath + sourceSets.main.output + sourceSets.client.compileClasspath + sourceSets.client.output
+sourceSets.clienttest.runtimeClasspath += sourceSets.main.runtimeClasspath + sourceSets.main.output + sourceSets.client.runtimeClasspath + sourceSets.client.output
 
 dependencies {
 	// To change the versions see the gradle.properties file

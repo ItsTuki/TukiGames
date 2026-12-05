@@ -30,6 +30,8 @@ public class TukiGamesClient implements ClientModInitializer {
 	public static final ModelLayerLocation SAPITO_LAYER = layer("sapito_sandiatti");
 	public static final ModelLayerLocation STRETCHED_CHICKEN_LAYER = layer("stretched_chicken");
 	public static final ModelLayerLocation GRIN_CUBE_LAYER = layer("grin_cube");
+	public static final ModelLayerLocation QUILTRO_LAYER = layer("quiltro");
+	public static final ModelLayerLocation PUDU_LAYER = layer("pudu");
 
 	private static final KeyMapping.Category CATEGORY = KeyMapping.Category.register(TukiGames.id("main"));
 	private static KeyMapping openMenuKey;
@@ -49,6 +51,8 @@ public class TukiGamesClient implements ClientModInitializer {
 		ModelLayerRegistry.registerModelLayer(SAPITO_LAYER, MemeModels.Sapito::createLayer);
 		ModelLayerRegistry.registerModelLayer(STRETCHED_CHICKEN_LAYER, MemeModels.StretchedChicken::createLayer);
 		ModelLayerRegistry.registerModelLayer(GRIN_CUBE_LAYER, MemeModels.GrinCube::createLayer);
+		ModelLayerRegistry.registerModelLayer(QUILTRO_LAYER, MemeModels.Quiltro::createLayer);
+		ModelLayerRegistry.registerModelLayer(PUDU_LAYER, MemeModels.Pudu::createLayer);
 
 		EntityRendererRegistry.register(ModEntities.WATCHER, WatcherRenderer::new);
 		EntityRendererRegistry.register(ModEntities.GLITCH_DOUBLE, GlitchDoubleRenderer::new);
@@ -57,6 +61,8 @@ public class TukiGamesClient implements ClientModInitializer {
 		EntityRendererRegistry.register(ModEntities.SAPITO_SANDIATTI, MemeRenderers.Sapito::new);
 		EntityRendererRegistry.register(ModEntities.STRETCHED_CHICKEN, MemeRenderers.StretchedChicken::new);
 		EntityRendererRegistry.register(ModEntities.GRIN_CUBE, MemeRenderers.GrinCube::new);
+		EntityRendererRegistry.register(ModEntities.QUILTRO, MemeRenderers.Quiltro::new);
+		EntityRendererRegistry.register(ModEntities.PUDU, MemeRenderers.Pudu::new);
 
 		// Menú: tecla G (configurable en Opciones > Controles) o el ítem "Control TukiGames".
 		openMenuKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.tukigames.menu", InputConstants.KEY_G, CATEGORY));

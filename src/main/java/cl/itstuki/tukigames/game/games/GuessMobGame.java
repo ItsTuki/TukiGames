@@ -164,8 +164,8 @@ public class GuessMobGame extends QuizGame {
 		MobQuestion(Entry entry) {
 			this.entry = entry;
 			this.height = Math.max(0.3F, entry.type().getDimensions().height());
-			this.finalScale = Math.max(0.6F, Math.min(5F, 3.2F / height));
-			this.startScale = Math.min(16F, finalScale * 3.5F);
+			this.finalScale = Math.max(0.6F, Math.min(6F, 4.5F / height));
+			this.startScale = Math.min(16F, finalScale * 3F);
 		}
 
 		@Override
@@ -194,6 +194,11 @@ public class GuessMobGame extends QuizGame {
 			mob.setSilent(true);
 			mob.setNoGravity(true);
 			mob.setPermanentlyInvulnerable(true);
+			// La silueta: invisible + brillo = sólo se ve el contorno. Se usa el efecto (el flag se reinicia solo).
+			if (mob instanceof LivingEntity le) {
+				le.addEffect(new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.INVISIBILITY,
+					net.minecraft.world.effect.MobEffectInstance.INFINITE_DURATION, 0, false, false));
+			}
 			mob.setInvisible(true);
 			mob.setGlowingTag(true);
 			mob.setCustomNameVisible(false);
@@ -241,6 +246,9 @@ public class GuessMobGame extends QuizGame {
 			}
 			if (!revealed && t >= REVEAL_AT) {
 				revealed = true;
+				if (mob instanceof LivingEntity le) {
+					le.removeEffect(net.minecraft.world.effect.MobEffects.INVISIBILITY);
+				}
 				mob.setInvisible(false);
 				mob.setGlowingTag(false);
 				cl.itstuki.tukigames.util.Fx.particles(level, ParticleTypes.POOF, mob.position().add(0, height * scale / 2, 0), 40, 1.0, 0.05);

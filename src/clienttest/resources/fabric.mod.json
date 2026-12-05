@@ -1,0 +1,9 @@
+{
+	"schemaVersion": 1,
+	"id": "tukigames_clienttest",
+	"version": "1.0.0",
+	"name": "TukiGames Client Test",
+	"environment": "client",
+	"entrypoints": { "fabric-client-gametest": ["cl.itstuki.tukigames.clienttest.ClientVisualTest"] },
+	"depends": { "tukigames": "*" }
+}

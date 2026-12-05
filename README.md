@@ -10,7 +10,7 @@ Mod de **Fabric para Minecraft 26.3** con 9 minijuegos pensados para grabar vide
 
 1. Instala **Fabric Loader 0.20.1** (o más nuevo) para Minecraft **26.3**.
 2. Copia en la carpeta `mods`:
-   - `tukigames-1.1.0.jar` (está en [Releases](https://github.com/ItsTuki/TukiGames/releases) y en la carpeta [`builds/`](builds/))
+   - `tukigames-1.1.1.jar` (está en [Releases](https://github.com/ItsTuki/TukiGames/releases) y en la carpeta [`builds/`](builds/))
    - [Fabric API](https://modrinth.com/mod/fabric-api) `0.167.0+26.3` (o más nuevo)
 3. **Todos** los jugadores necesitan el mod, porque tiene ítems, bloques, mobs y un menú propios. Sirve en un servidor dedicado, en un mundo LAN o en un singleplayer.
 
@@ -138,11 +138,12 @@ Necesitas JDK 25.
 ```
 ./gradlew build                 # jar en build/libs/
 ./gradlew runClient             # cliente de prueba
-./gradlew runSmokeServer        # prueba automática: juega los 9 minijuegos con jugadores simulados
+./gradlew runSmokeServer        # prueba de servidor: juega los 9 minijuegos con jugadores simulados
+./gradlew runClientGameTest     # prueba de cliente: abre el juego, dibuja mobs, trajes y menú, y saca capturas
 python3 tools/make_textures.py  # regenera las texturas (Pillow)
 python3 tools/make_assets.py    # regenera modelos, idiomas y sonidos (numpy + ffmpeg)
 ```
 
-La prueba automática vive en `src/smoketest` y **no** se incluye en el jar. Para correrla, `run-smoke/eula.txt` tiene que tener `eula=true`, lo que significa aceptar el [EULA de Minecraft](https://www.minecraft.net/eula).
+Las pruebas automáticas viven en `src/smoketest` y `src/clienttest`, y **no** se incluyen en el jar. Las capturas de la prueba de cliente quedan en `run-clienttest/screenshots`. Para correrla, `run-smoke/eula.txt` tiene que tener `eula=true`, lo que significa aceptar el [EULA de Minecraft](https://www.minecraft.net/eula).
 
 Autor: **ItsTuki**

@@ -3,6 +3,7 @@ package cl.itstuki.tukigames.client.render;
 import cl.itstuki.tukigames.TukiGames;
 import cl.itstuki.tukigames.client.TukiGamesClient;
 import cl.itstuki.tukigames.client.model.MemeModels;
+import cl.itstuki.tukigames.entity.ChileMobs;
 import cl.itstuki.tukigames.entity.CursedMobs;
 import cl.itstuki.tukigames.entity.PinguininiEntity;
 import cl.itstuki.tukigames.entity.SapitoSandiattiEntity;
@@ -101,6 +102,42 @@ public final class MemeRenderers {
 			// Se aplasta un poco al estar en el suelo, como si respirara.
 			float squash = 1F + net.minecraft.util.Mth.sin(state.ageInTicks * 0.2F) * 0.04F;
 			poseStack.scale(1.1F / squash, 1.1F * squash, 1.1F / squash);
+		}
+
+		@Override
+		public Identifier getTextureLocation(LivingEntityRenderState state) {
+			return TEXTURE;
+		}
+	}
+
+	public static class Quiltro extends MobRenderer<ChileMobs.Quiltro, LivingEntityRenderState, MemeModels.Quiltro> {
+		private static final Identifier TEXTURE = TukiGames.id("textures/entity/quiltro.png");
+
+		public Quiltro(EntityRendererProvider.Context ctx) {
+			super(ctx, new MemeModels.Quiltro(ctx.bakeLayer(TukiGamesClient.QUILTRO_LAYER)), 0.4F);
+		}
+
+		@Override
+		public LivingEntityRenderState createRenderState() {
+			return new LivingEntityRenderState();
+		}
+
+		@Override
+		public Identifier getTextureLocation(LivingEntityRenderState state) {
+			return TEXTURE;
+		}
+	}
+
+	public static class Pudu extends MobRenderer<ChileMobs.Pudu, LivingEntityRenderState, MemeModels.Pudu> {
+		private static final Identifier TEXTURE = TukiGames.id("textures/entity/pudu.png");
+
+		public Pudu(EntityRendererProvider.Context ctx) {
+			super(ctx, new MemeModels.Pudu(ctx.bakeLayer(TukiGamesClient.PUDU_LAYER)), 0.3F);
+		}
+
+		@Override
+		public LivingEntityRenderState createRenderState() {
+			return new LivingEntityRenderState();
 		}
 
 		@Override
