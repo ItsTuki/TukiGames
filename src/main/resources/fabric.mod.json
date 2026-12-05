@@ -3,7 +3,7 @@
 	"id": "tukigames",
 	"version": "${version}",
 	"name": "TukiGames",
-	"description": "Minijuegos para videos: TNT Run, Sumo, Parkour, Escondite, Adivina la palabra, Build Battle, Murder Mystery, Adivina el bloque y Adivina el mod. Incluye mobs y objetos propios.",
+	"description": "Minijuegos para videos: TNT Run, Sumo, Parkour, Escondite, Adivina la palabra, Build Battle, Murder Mystery, Adivina el bloque y Adivina el mob. Incluye mobs y objetos propios.",
 	"authors": [
 		"ItsTuki"
 	],

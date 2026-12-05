@@ -30,6 +30,15 @@ public class GlitchDoubleEntity extends PathfinderMob {
 	private final ArrayDeque<Frame> frames = new ArrayDeque<>();
 	private UUID target;
 	private int nextGlitch = 100;
+	private int lifetime = -1;
+
+	/** Hace que copie a este jugador durante cierta cantidad de ticks (lo usa el Espejo Cursed). */
+	public void bind(Player player, int ticks) {
+		this.target = player.getUUID();
+		this.lifetime = ticks;
+		this.setCustomName(Component.literal(corrupt(player.getScoreboardName())));
+		this.setCustomNameVisible(true);
+	}
 
 	public GlitchDoubleEntity(EntityType<? extends GlitchDoubleEntity> type, Level level) {
 		super(type, level);
@@ -74,6 +83,10 @@ public class GlitchDoubleEntity extends PathfinderMob {
 	@Override
 	protected void customServerAiStep(ServerLevel level) {
 		super.customServerAiStep(level);
+		if (lifetime > 0 && --lifetime == 0) {
+			glitchAway(level);
+			return;
+		}
 		Player player = target == null ? null : level.getPlayerByUUID(target);
 		if (player == null || player.isSpectator() || player.distanceTo(this) > 64) {
 			Player nearest = level.getNearestPlayer(this, 32);

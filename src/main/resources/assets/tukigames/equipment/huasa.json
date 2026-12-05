@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "tukigames:huasa"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "tukigames:huasa"
+      }
+    ]
+  }
+}

@@ -564,3 +564,792 @@ coin = Image.open(os.path.join(ITEM, "tuki_coin.png")).resize((12, 12), Image.NE
 icon.alpha_composite(coin, (18, 18))
 icon.resize((128, 128), Image.NEAREST).save(os.path.join(ROOT, "icon.png"))
 print("Texturas generadas.")
+
+# ============================================================================= v1.1: menú, ASMR, brainrot, cursed y Chile
+
+sprite("game_remote", [
+    "................",
+    "................",
+    "....pppppppp....",
+    "..ppPPPPPPPPpp..",
+    ".pPPWPPPPPPyPPp.",
+    ".pPWWWPPPPgPrPp.",
+    ".pPPWPPPPPPbPPp.",
+    ".pPPPPPkkPPPPPp.",
+    ".pPPPPPPPPPPPPp.",
+    ".pPPPpppppPPPPp.",
+    "..pPp......pPp..",
+    "...p........p...",
+    "................",
+    "................",
+    "................",
+    "................",
+], {"p": "4A148C", "P": "7B1FA2", "W": "E1BEE7", "y": "FFD600", "g": "00E676", "r": "FF1744", "b": "2979FF", "k": "212121"})
+
+sprite("fidget_spinner", [
+    "................",
+    "......bBBb......",
+    ".....bBhBBb.....",
+    ".....bBBBBb.....",
+    "......bBBb......",
+    ".......bb.......",
+    "......gGGg......",
+    ".....gGWWGg.....",
+    "..bbbgGWWGgbbb..",
+    ".bBBBBgGGgBBBBb.",
+    "bBhBBb.gg.bBBhBb",
+    "bBBBBb....bBBBBb",
+    ".bBBb......bBBb.",
+    "..bb........bb..",
+    "................",
+    "................",
+], {"b": "0D47A1", "B": "2196F3", "h": "90CAF9", "g": "616161", "G": "BDBDBD", "W": "FFFFFF"})
+
+sprite("fidget_spinner_spinning", [
+    "................",
+    ".....bbbbbb.....",
+    "...bbBBhBBBbb...",
+    "..bBBh....BBBb..",
+    ".bBB........BBb.",
+    ".bBh..gGGg...Bb.",
+    "bBB..gGWWGg..BBb",
+    "bB...gWWWWg...Bb",
+    "bB...gWWWWg..hBb",
+    "bBB..gGWWGg..BBb",
+    ".bB...gGGg..BBb.",
+    ".bBB.......hBBb.",
+    "..bBBB....BBBb..",
+    "...bbBBBhBBbb...",
+    ".....bbbbbb.....",
+    "................",
+], {"b": "0D47A1", "B": "64B5F6", "h": "E3F2FD", "g": "616161", "G": "BDBDBD", "W": "FFFFFF"})
+
+sprite("asmr_keyboard", [
+    "................",
+    "................",
+    "................",
+    "................",
+    "kkkkkkkkkkkkkkkk",
+    "kWkWkWkWkWkWkWkk",
+    "kkkkkkkkkkkkkkkk",
+    "kkWkWkWkWkWkWkWk",
+    "kkkkkkkkkkkkkkkk",
+    "kWkWkWWWWWWkWkWk",
+    "kkkkkkkkkkkkkkkk",
+    "rroooyyygggbbbpp",
+    "................",
+    "................",
+    "................",
+    "................",
+], {"k": "212121", "W": "9E9E9E", "r": "FF1744", "o": "FF9100", "y": "FFEA00", "g": "00E676", "b": "2979FF", "p": "D500F9"})
+
+sprite("slime_toy", [
+    "................",
+    "................",
+    "................",
+    "......gggg......",
+    "....ggGGGGgg....",
+    "...gGGhhGGGGg...",
+    "..gGGhhGGGGGGg..",
+    "..gGGGGGGGGGGg..",
+    ".gGGGGGGGGGGGGg.",
+    ".gGGGGGGGGGhGGg.",
+    ".gGGGGGGGGGGGGg.",
+    "..gGGGGGGGGGGg..",
+    "...ggGGGGGGgg...",
+    ".....gggggg.....",
+    "................",
+    "................",
+], {"g": "1B5E20", "G": "76FF03", "h": "E6FFC8"})
+
+sprite("pop_it", [
+    "................",
+    ".kkkkkkkkkkkkkk.",
+    ".kRrRrRrRrRrRrk.",
+    ".kOoOoOoOoOoOok.",
+    ".kYyYyYyYyYyYyk.",
+    ".kGgGgGgGgGgGgk.",
+    ".kBbBbBbBbBbBbk.",
+    ".kPpPpPpPpPpPpk.",
+    ".kRrRrRrRrRrRrk.",
+    ".kOoOoOoOoOoOok.",
+    ".kYyYyYyYyYyYyk.",
+    ".kGgGgGgGgGgGgk.",
+    ".kBbBbBbBbBbBbk.",
+    ".kPpPpPpPpPpPpk.",
+    ".kkkkkkkkkkkkkk.",
+    "................",
+], {"k": "37474F", "R": "FF5252", "r": "D50000", "O": "FFAB40", "o": "E65100", "Y": "FFFF8D", "y": "FFD600",
+    "G": "B9F6CA", "g": "00C853", "B": "82B1FF", "b": "2962FF", "P": "EA80FC", "p": "AA00FF"})
+
+sprite("bubble_wrap", [
+    "................",
+    ".wwwwwwwwwwwwww.",
+    ".wcCwcCwcCwcCww.",
+    ".wCcwCcwCcwCcww.",
+    ".wwwwwwwwwwwwww.",
+    ".wwcCwcCwcCwcCw.",
+    ".wwCcwCcwCcwCcw.",
+    ".wwwwwwwwwwwwww.",
+    ".wcCwcCwcCwcCww.",
+    ".wCcwCcwCcwCcww.",
+    ".wwwwwwwwwwwwww.",
+    ".wwcCwcCwcCwcCw.",
+    ".wwCcwCcwCcwCcw.",
+    ".wwwwwwwwwwwwww.",
+    "................",
+    "................",
+], {"w": "B3E5FC", "c": "FFFFFF", "C": "81D4FA"})
+
+sprite("cursed_cookie", [
+    "................",
+    ".....dddddd.....",
+    "...ddCCCCCCdd...",
+    "..dCCkCCCCCCCd..",
+    "..dCCCCCWWWCCd..",
+    ".dCCCCCWRRRWCCd.",
+    ".dCkCCCWRKRWCCd.",
+    ".dCCCCCWRRRWCCd.",
+    ".dCCCCCCWWWCkCd.",
+    ".dCCkCCCCCCCCCd.",
+    ".dCCmTmTmTmCCCd.",
+    "..dCCmmmmmCCCd..",
+    "..dCCCCCkCCCCd..",
+    "...ddCCCCCCdd...",
+    ".....dddddd.....",
+    "................",
+], {"d": "4E2A12", "C": "A0662E", "k": "2B1608", "W": "FFFFFF", "R": "D50000", "K": "000000", "m": "6A1B1B", "T": "FFF8E1"})
+
+sprite("cursed_mirror", [
+    "................",
+    ".....gGGGGg.....",
+    "....gGsssSGg....",
+    "...gGsssSsssGg..",
+    "...GssRsssRssG..",
+    "...GsssSssssSG..",
+    "...GssSssssssG..",
+    "...gGsssssSsGg..",
+    "....gGssSssGg...",
+    ".....gGGGGGg....",
+    ".......gG.......",
+    ".......gG.......",
+    ".......gG.......",
+    "......gGGg......",
+    ".......gg.......",
+    "................",
+], {"g": "4A148C", "G": "7B1FA2", "s": "1A2027", "S": "B0BEC5", "R": "FF1744"})
+
+sprite("completo", [
+    "................",
+    "................",
+    "................",
+    "................",
+    "..bbbbbbbbbbbb..",
+    ".bBBBBBBBBBBBBb.",
+    ".bWWWWWWWWWWWWb.",
+    ".bGGgGGgGGgGGGb.",
+    ".bRrRRrRRrRRrRb.",
+    ".bSSSSSSSSSSSSb.",
+    ".bBBBBBBBBBBBBb.",
+    "..bbbbbbbbbbbb..",
+    "................",
+    "................",
+    "................",
+    "................",
+], {"b": "8D5A2B", "B": "E0A66B", "W": "FFFDE7", "G": "7CB342", "g": "33691E", "R": "E53935", "r": "B71C1C", "S": "C1440E"})
+
+sprite("empanada", [
+    "................",
+    "................",
+    "................",
+    "................",
+    "......dddd......",
+    "....ddGGGGdd....",
+    "...dGGGhhGGGd...",
+    "..dGGGhGGGGGGd..",
+    ".dGGGGGGGGGGGGd.",
+    ".dGGGGGGGGGGGGd.",
+    ".rdrdrdrdrdrdrd.",
+    "..rrrrrrrrrrrr..",
+    "................",
+    "................",
+    "................",
+    "................",
+], {"d": "A0661F", "G": "F2B544", "h": "FFE0A0", "r": "C27A28"})
+
+sprite("sopaipilla", [
+    "................",
+    "................",
+    ".....dddddd.....",
+    "...ddOOOOOOdd...",
+    "..dOOhhOOOOOOd..",
+    "..dOhOOkOOkOOd..",
+    ".dOOOOOOOOOOOOd.",
+    ".dOOOkOOOOOkOOd.",
+    ".dOOOOOOOOOOOOd.",
+    ".dOOOOOkOOOOOOd.",
+    "..dOOOOOOOOOOd..",
+    "..dOOkOOOOkOOd..",
+    "...ddOOOOOOdd...",
+    ".....dddddd.....",
+    "................",
+    "................",
+], {"d": "A04A00", "O": "F57C00", "h": "FFB74D", "k": "BF5B00"})
+
+sprite("mote_con_huesillo", [
+    "................",
+    "...gggggggggg...",
+    "...gWWWWWWWWg...",
+    "...gLLLLLLLLg...",
+    "...gLLLLLLLLg...",
+    "...gLLPPPLLLg...",
+    "...gLPPpPPLLg...",
+    "...gLLPPPLLLg...",
+    "...gLLLLLLLLg...",
+    "...gLmLmmLmLg...",
+    "...gmmmmmmmmg...",
+    "...gmMmmMmmmg...",
+    "...gmmmmmmmmg...",
+    "...gggggggggg...",
+    "................",
+    "................",
+], {"g": "CFD8DC", "W": "FFFFFF", "L": "A1661E", "P": "FFA726", "p": "E65100", "m": "FFF3D6", "M": "E0C9A0"})
+
+sprite("volantin", [
+    "........R.......",
+    ".......RRR......",
+    "......RRRRR.....",
+    ".....RRRRRRR....",
+    "....RRRRRRRRR...",
+    "...WWWWWWWWWWW..",
+    "....WWWWWWWWW...",
+    ".....BBBBBBB....",
+    "......BBBBB.....",
+    ".......BBB......",
+    "........B.......",
+    "........s.......",
+    ".......s.r......",
+    "......s..w......",
+    ".....s...b......",
+    "....s...........",
+], {"R": "D52B1E", "W": "FFFFFF", "B": "0039A6", "s": "8D6E63", "r": "D52B1E", "w": "EEEEEE", "b": "0039A6"})
+
+sprite("trompo", [
+    "................",
+    ".......ss.......",
+    ".......ss.......",
+    ".....wwwwww.....",
+    "....wWWWWWWw....",
+    "...wWRRRRRRWw...",
+    "...wWWWWWWWWw...",
+    "....wWBBBBWw....",
+    ".....wWWWWw.....",
+    "......wWWw......",
+    ".......wW.......",
+    ".......mm.......",
+    ".......m........",
+    "................",
+    "................",
+    "................",
+], {"s": "6D4C41", "w": "8D5A2B", "W": "D7A46A", "R": "E53935", "B": "1E88E5", "m": "9E9E9E"})
+
+sprite("trompo_spinning", [
+    "................",
+    ".......ss.......",
+    "...w...ss...w...",
+    ".....wwwwww.....",
+    "..w.wWRWRWWw.w..",
+    "...wRWRWRWRWw...",
+    "...wWBWRWBWRw...",
+    "....wRWBWRWw....",
+    ".....wWWWWw.....",
+    "......wWWw......",
+    ".......wW.......",
+    ".......mm.......",
+    "......c.m.c.....",
+    ".....c.....c....",
+    "................",
+    "................",
+], {"s": "6D4C41", "w": "8D5A2B", "W": "D7A46A", "R": "E53935", "B": "1E88E5", "m": "9E9E9E", "c": "E0E0E0"})
+
+egg("pinguinini_spawn_egg", "B0BEC5", "607D8B", "212121", "FF9800", 21)
+egg("sapito_sandiatti_spawn_egg", "43A047", "1B5E20", "E53935", "212121", 22)
+egg("stretched_chicken_spawn_egg", "E0E0E0", "9E9E9E", "B71C1C", "212121", 23)
+egg("grin_cube_spawn_egg", "2E2A3A", "15121C", "FFFFFF", "C62828", 24)
+egg("quiltro_spawn_egg", "8D6E63", "5D4037", "D7B98E", "3E2723", 25)
+egg("pudu_spawn_egg", "A1673C", "6D4528", "4E342E", "D7B98E", 26)
+
+# --- Pingüinini Tostadorini (64x64)
+rng = random.Random(31)
+pin = Image.new("RGBA", (64, 64), (0, 0, 0, 0))
+
+
+def toaster(face, x, y, w, h):
+    if face == "top":
+        if y in (1, 2, 4, 5) and 1 <= x <= w - 2:
+            return "263238"
+        return "CFD8DC"
+    if face == "front":
+        if y == h - 2 and 2 <= x <= w - 3:
+            return "455A64"
+        if 2 <= y <= 4 and x in (7, 8):
+            return "FF7043" if y == 3 else "D84315"
+    base = "B0BEC5" if (x + y) % 5 else "ECEFF1"
+    if y == 0:
+        return "ECEFF1"
+    return base
+
+
+def phead(face, x, y, w, h):
+    if face == "front":
+        if 1 <= x <= 4 and y >= 2:
+            if y == 2 and x in (1, 4):
+                return "000000"
+            return "FFFFFF"
+        if y == 2 and x in (1, 4):
+            return "000000"
+    return "1E1E1E" if rng.random() < 0.85 else "2C2C2C"
+
+
+box(pin, 0, 0, 10, 9, 7, toaster)
+box(pin, 34, 0, 1, 3, 2, lambda f, x, y, w, h: "212121")
+box(pin, 0, 16, 6, 6, 6, phead)
+box(pin, 24, 16, 2, 2, 2, lambda f, x, y, w, h: "FF9800" if y == 0 else "EF6C00")
+box(pin, 32, 16, 1, 6, 3, lambda f, x, y, w, h: "1E1E1E")
+box(pin, 0, 28, 3, 2, 4, lambda f, x, y, w, h: "FF9800")
+pin.save(os.path.join(ENTITY, "pinguinini.png"))
+
+# --- Sapito Sandiatti (64x32)
+rng = random.Random(32)
+sap = Image.new("RGBA", (64, 32), (0, 0, 0, 0))
+
+
+def melon_body(face, x, y, w, h):
+    if face == "top":
+        return "2E7D32" if (x // 2) % 2 == 0 else "66BB6A"
+    if face == "bottom":
+        return "C5E1A5"
+    if y == 0:
+        return "2E7D32"
+    if y == 1:
+        return "F1F8E9"
+    return "111111" if rng.random() < 0.08 else "E53935" if rng.random() < 0.8 else "EF5350"
+
+
+def melon_head(face, x, y, w, h):
+    if face == "front" and y == h - 1 and 1 <= x <= w - 2:
+        return "8E1B1B"
+    return melon_body(face, x, y, w, h)
+
+
+box(sap, 0, 0, 7, 5, 8, melon_body)
+box(sap, 0, 13, 7, 3, 6, melon_head)
+box(sap, 30, 0, 2, 2, 2, lambda f, x, y, w, h: "000000" if f == "front" and x == 0 and y == 1 else "FFFFFF")
+box(sap, 38, 0, 3, 4, 3, lambda f, x, y, w, h: "D32F2F" if y == h - 1 and f != "top" else "141414")
+box(sap, 38, 7, 5, 1, 5, lambda f, x, y, w, h: "141414")
+box(sap, 26, 13, 3, 2, 5, lambda f, x, y, w, h: "388E3C")
+box(sap, 42, 13, 2, 3, 2, lambda f, x, y, w, h: "43A047")
+sap.save(os.path.join(ENTITY, "sapito_sandiatti.png"))
+
+# --- Pollo Estirado (64x32, misma UV que el pollo + cuello)
+rng = random.Random(33)
+sc = Image.new("RGBA", (64, 32), (0, 0, 0, 0))
+
+
+def pale(face, x, y, w, h):
+    return "E0E0E0" if rng.random() < 0.7 else "BDBDBD" if rng.random() < 0.8 else "F5F5F5"
+
+
+def shead(face, x, y, w, h):
+    if face == "front" and y == 1 and x in (0, 3):
+        return "D50000"
+    if face in ("right", "left") and y == 1 and x == 1:
+        return "D50000"
+    return pale(face, x, y, w, h)
+
+
+box(sc, 0, 0, 4, 6, 3, shead)
+box(sc, 14, 0, 4, 2, 2, lambda f, x, y, w, h: "424242")
+box(sc, 0, 9, 6, 8, 6, pale)
+box(sc, 34, 0, 3, 5, 3, lambda f, x, y, w, h: "6D4C41")
+box(sc, 46, 0, 2, 12, 2, lambda f, x, y, w, h: "D7CCC8" if (y + x) % 4 else "A1887F")
+sc.save(os.path.join(ENTITY, "stretched_chicken.png"))
+
+# --- Cubo Sonriente (64x32)
+rng = random.Random(34)
+gc = Image.new("RGBA", (64, 32), (0, 0, 0, 0))
+GRIN = [
+    "..........",
+    "..........",
+    "..KK..KK..",
+    "..Kw..Kw..",
+    "..........",
+    ".RRRRRRRR.",
+    "RTTTTTTTTR",
+    "RTkTkTkTkR",
+    ".RRRRRRRR.",
+    "..........",
+]
+
+
+def grin(face, x, y, w, h):
+    base = "2E2A3A" if rng.random() < 0.8 else "37324A"
+    if face == "front":
+        ch = GRIN[y][x]
+        return {"K": "000000", "w": "FFFFFF", "R": "8E1B2A", "T": "F5F0E1", "k": "BDB8A8"}.get(ch, base)
+    return base
+
+
+box(gc, 0, 0, 10, 10, 10, grin)
+gc.save(os.path.join(ENTITY, "grin_cube.png"))
+
+# --- Quiltro (64x32)
+rng = random.Random(35)
+qt = Image.new("RGBA", (64, 32), (0, 0, 0, 0))
+
+
+def scruffy(face, x, y, w, h):
+    n = rng.random()
+    if face == "bottom":
+        return "D7B98E"
+    return "8D6E63" if n < 0.55 else "795548" if n < 0.8 else "D7B98E"
+
+
+def qhead(face, x, y, w, h):
+    if face == "front" and y == 2 and x in (1, 4):
+        return "1A1A1A"
+    return scruffy(face, x, y, w, h)
+
+
+box(qt, 0, 0, 6, 6, 10, scruffy)
+box(qt, 32, 0, 6, 6, 5, qhead)
+box(qt, 32, 11, 3, 3, 3, lambda f, x, y, w, h: "1A1A1A" if f == "front" and y == 0 and x == 1 else "D7B98E")
+box(qt, 44, 11, 2, 2, 1, lambda f, x, y, w, h: "4E342E")
+box(qt, 50, 11, 2, 6, 2, lambda f, x, y, w, h: "795548" if y < 5 else "D7B98E")
+box(qt, 0, 16, 2, 6, 2, lambda f, x, y, w, h: "8D6E63" if y < 4 else "D7B98E")
+qt.save(os.path.join(ENTITY, "quiltro.png"))
+
+# --- Pudú (64x32)
+rng = random.Random(36)
+pd = Image.new("RGBA", (64, 32), (0, 0, 0, 0))
+
+
+def pudu_fur(face, x, y, w, h):
+    if face == "bottom":
+        return "C9A27E"
+    return "A1673C" if rng.random() < 0.75 else "8D5530"
+
+
+def pudu_head(face, x, y, w, h):
+    if face == "front" and y == 1 and x in (0, 3):
+        return "111111"
+    return pudu_fur(face, x, y, w, h)
+
+
+box(pd, 0, 0, 5, 5, 8, pudu_fur)
+box(pd, 26, 0, 4, 4, 4, pudu_head)
+box(pd, 42, 0, 2, 2, 2, lambda f, x, y, w, h: "3E2723")
+box(pd, 42, 4, 2, 1, 1, lambda f, x, y, w, h: "6D4528")
+box(pd, 50, 0, 1, 2, 1, lambda f, x, y, w, h: "D7B98E")
+box(pd, 0, 13, 2, 5, 2, lambda f, x, y, w, h: "4E342E" if y > 2 else "8D5530")
+pd.save(os.path.join(ENTITY, "pudu.png"))
+print("Texturas v1.1 generadas.")
+
+# ============================================================================= trajes típicos (huaso / huasa)
+EQ = os.path.join(ROOT, "textures", "entity", "equipment")
+os.makedirs(os.path.join(EQ, "humanoid"), exist_ok=True)
+os.makedirs(os.path.join(EQ, "humanoid_leggings"), exist_ok=True)
+STRIPES = ["C62828", "C62828", "FFFFFF", "1565C0", "1565C0", "FFFFFF", "2E7D32", "F9A825", "C62828", "FFFFFF", "1565C0", "6D4C41"]
+
+
+def straw(x, y):
+    return "E6C77A" if (x + y) % 3 else "D4AF5A"
+
+
+# --- Huaso: chupalla + manta + botas con espuelas
+hz = Image.new("RGBA", (64, 32), (0, 0, 0, 0))
+
+
+def chupalla(face, x, y, w, h):
+    if face == "top":
+        return straw(x, y)
+    if face == "bottom":
+        return None
+    if y < 3:
+        return straw(x, y)
+    if y == 3:
+        return "212121"
+    return None
+
+
+def manta(face, x, y, w, h):
+    if face in ("top", "bottom"):
+        return STRIPES[0]
+    return STRIPES[y % len(STRIPES)]
+
+
+def manta_arm(face, x, y, w, h):
+    if face == "top":
+        return STRIPES[0]
+    if y < 6:
+        return STRIPES[y % len(STRIPES)]
+    if face == "bottom":
+        return "FFFFFF"
+    return "F5F5F5"
+
+
+def botas(face, x, y, w, h):
+    if face == "top":
+        return None
+    if face == "bottom":
+        return "1A1A1A"
+    if y >= 7:
+        if face == "back" and y == h - 2 and x in (1, 2):
+            return "CFD8DC"  # espuela
+        return "2B2B2B" if y < h - 1 else "111111"
+    return None
+
+
+box(hz, 0, 0, 8, 8, 8, chupalla)
+box(hz, 16, 16, 8, 12, 4, manta)
+box(hz, 40, 16, 4, 12, 4, manta_arm)
+box(hz, 0, 16, 4, 12, 4, botas)
+hz.save(os.path.join(EQ, "humanoid", "huaso.png"))
+
+hl = Image.new("RGBA", (64, 32), (0, 0, 0, 0))
+
+
+def pantalon(face, x, y, w, h):
+    if face == "top":
+        return None
+    return "37474F" if x % 4 else "263238"
+
+
+def faja(face, x, y, w, h):
+    if face in ("front", "back", "left", "right") and y >= h - 3:
+        return "C62828" if y != h - 2 else "B71C1C"
+    return None
+
+
+box(hl, 0, 16, 4, 12, 4, pantalon)
+box(hl, 16, 16, 8, 12, 4, faja)
+hl.save(os.path.join(EQ, "humanoid_leggings", "huaso.png"))
+
+# --- Huasa (china): vestido floreado con delantal blanco + falda + zapatitos
+rng = random.Random(41)
+ha = Image.new("RGBA", (64, 32), (0, 0, 0, 0))
+
+
+def floral(x, y):
+    n = rng.random()
+    if n < 0.12:
+        return "FFFFFF"
+    if n < 0.18:
+        return "FFEB3B"
+    if n < 0.22:
+        return "4CAF50"
+    return "D32F2F"
+
+
+def vestido(face, x, y, w, h):
+    if face in ("top", "bottom"):
+        return "D32F2F"
+    if face == "front" and y >= 6 and 1 <= x <= w - 2:
+        return "FAFAFA" if (x + y) % 5 else "E0E0E0"  # delantal
+    return floral(x, y)
+
+
+def manga(face, x, y, w, h):
+    if face == "top":
+        return "D32F2F"
+    if y < 4:
+        return "FFFFFF" if y == 3 else floral(x, y)
+    return None
+
+
+def zapatos(face, x, y, w, h):
+    if face == "top":
+        return None
+    if face == "bottom":
+        return "111111"
+    if y >= h - 2:
+        return "1A1A1A"
+    return None
+
+
+box(ha, 16, 16, 8, 12, 4, vestido)
+box(ha, 40, 16, 4, 12, 4, manga)
+box(ha, 0, 16, 4, 12, 4, zapatos)
+ha.save(os.path.join(EQ, "humanoid", "huasa.png"))
+
+hfl = Image.new("RGBA", (64, 32), (0, 0, 0, 0))
+
+
+def falda(face, x, y, w, h):
+    if face == "top":
+        return None
+    if y < 7:
+        if face == "front" and 1 <= x <= w - 2:
+            return "FAFAFA"
+        return floral(x, y)
+    if y == 7:
+        return "FFFFFF"  # vuelo de encaje
+    return None
+
+
+def cintura(face, x, y, w, h):
+    if face in ("front", "back", "left", "right") and y >= h - 4:
+        return floral(x, y) if face != "front" else "FAFAFA"
+    return None
+
+
+box(hfl, 0, 16, 4, 12, 4, falda)
+box(hfl, 16, 16, 8, 12, 4, cintura)
+hfl.save(os.path.join(EQ, "humanoid_leggings", "huasa.png"))
+
+# --- íconos
+sprite("chupalla", [
+    "................",
+    "................",
+    "................",
+    "................",
+    "......ssss......",
+    ".....sSSSSs.....",
+    ".....SSSSSS.....",
+    ".....kkkkkk.....",
+    "..ssSSSSSSSSss..",
+    ".sSSSSSSSSSSSSs.",
+    "ssssssssssssssss",
+    "................",
+    "................",
+    "................",
+    "................",
+    "................",
+], {"s": "B8923A", "S": "E6C77A", "k": "212121"})
+sprite("huaso_manta", [
+    "................",
+    "...rrrrrrrrrr...",
+    "..rrrrrrrrrrrr..",
+    ".rrrrrr..rrrrrr.",
+    ".WWWWWWWWWWWWWW.",
+    ".bbbbbbbbbbbbbb.",
+    ".bbbbbbbbbbbbbb.",
+    ".WWWWWWWWWWWWWW.",
+    ".gggggggggggggg.",
+    ".yyyyyyyyyyyyyy.",
+    ".rrrrrrrrrrrrrr.",
+    ".WWWWWWWWWWWWWW.",
+    ".bbbbbbbbbbbbbb.",
+    "..f.f.f.f.f.f.f.",
+    "................",
+    "................",
+], {"r": "C62828", "W": "FFFFFF", "b": "1565C0", "g": "2E7D32", "y": "F9A825", "f": "8D6E63"})
+sprite("huaso_pantalon", [
+    "................",
+    "...rrrrrrrrrr...",
+    "...RRRRRRRRRR...",
+    "...pppppppppp...",
+    "...pppppppppp...",
+    "...ppppPPpppp...",
+    "...pppp..pppp...",
+    "...pppp..pppp...",
+    "...pppp..pppp...",
+    "...pppp..pppp...",
+    "...pppp..pppp...",
+    "...pppp..pppp...",
+    "...pppp..pppp...",
+    "...PPPP..PPPP...",
+    "................",
+    "................",
+], {"r": "C62828", "R": "B71C1C", "p": "37474F", "P": "263238"})
+sprite("huaso_botas", [
+    "................",
+    "................",
+    "................",
+    "...kkk....kkk...",
+    "...kKk....kKk...",
+    "...kKk....kKk...",
+    "...kKk....kKk...",
+    "...kKk....kKk...",
+    "...kKkk...kKkk..",
+    "..kKKKKk.kKKKKk.",
+    "..kkkkkk.kkkkkk.",
+    ".s.......s......",
+    "s.s.....s.s.....",
+    ".s.......s......",
+    "................",
+    "................",
+], {"k": "111111", "K": "3E3E3E", "s": "CFD8DC"})
+sprite("huasa_vestido", [
+    "................",
+    "...rrr....rrr...",
+    "..rRRRrrrrRRRr..",
+    "..rRwRRyRRRwRr..",
+    "...rRRRRRRRRr...",
+    "...rRgRWWRRRr...",
+    "...rRRWWWWRyr...",
+    "..rRRWWWWWWRRr..",
+    "..rRwWWWWWWRRr..",
+    ".rRRRWWWWWWRwRr.",
+    ".rRyRWWWWWWRRRr.",
+    "rRRRRWWWWWWRRRRr",
+    "rRwRRRWWWWRRyRRr",
+    "wwwwwwwwwwwwwwww",
+    "................",
+    "................",
+], {"r": "8E1B1B", "R": "D32F2F", "w": "FFFFFF", "y": "FFEB3B", "g": "4CAF50", "W": "FAFAFA"})
+sprite("huasa_falda", [
+    "................",
+    "....rrrrrrrr....",
+    "....RRRRRRRR....",
+    "...rRwRRWWRRr...",
+    "...RRRRWWWRyR...",
+    "..rRRgRWWWRRRr..",
+    "..RRRRWWWWRRwR..",
+    ".rRwRRWWWWRRRRr.",
+    ".RRRRRWWWWWRRgR.",
+    "rRRyRWWWWWWRRRRr",
+    "RRRRRWWWWWWRwRRR",
+    "wwwwwwwwwwwwwwww",
+    "................",
+    "................",
+    "................",
+    "................",
+], {"r": "8E1B1B", "R": "D32F2F", "w": "FFFFFF", "y": "FFEB3B", "g": "4CAF50", "W": "FAFAFA"})
+sprite("huasa_zapatos", [
+    "................",
+    "................",
+    "................",
+    "................",
+    "................",
+    "................",
+    "................",
+    "....kk....kk....",
+    "...kKKk..kKKk...",
+    "..kKKKKk.kKKKKk.",
+    "..kkkkkk.kkkkkk.",
+    "...k....k...k...",
+    "................",
+    "................",
+    "................",
+    "................",
+], {"k": "111111", "K": "3E3E3E"})
+sprite("panuelo", [
+    "................",
+    "..........wwww..",
+    ".........wWWWWw.",
+    "........wWWWWWw.",
+    ".......wWWWWWw..",
+    "......wWWWWWw...",
+    ".....wWWWWWw....",
+    "....wWWWWWw.....",
+    "....wWWWWw......",
+    "...wWWWWw.......",
+    "...wWWWw........",
+    "..wWWWw.........",
+    "..hhw...........",
+    ".hhh............",
+    ".hh.............",
+    "................",
+], {"w": "BDBDBD", "W": "FFFFFF", "h": "E0AC69"})
+print("Trajes típicos generados.")

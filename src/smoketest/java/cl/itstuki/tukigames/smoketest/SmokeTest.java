@@ -81,7 +81,7 @@ public class SmokeTest implements ModInitializer {
 			// Los mobs ya se probaron; se eliminan para que el pollo no le robe ítems a los testers.
 			int n = 0;
 			for (Entity e : level.getAllEntities()) {
-				if (e.getType() == ModEntities.WATCHER || e.getType() == ModEntities.GLITCH_DOUBLE || e.getType() == ModEntities.SCREAMING_CHICKEN) {
+				if (net.minecraft.core.registries.BuiltInRegistries.ENTITY_TYPE.getKey(e.getType()).getNamespace().equals("tukigames")) {
 					LOG.info("SMOKE: mob {} siguió vivo 70 ticks en {}", e.getType(), e.blockPosition());
 					e.discard();
 					n++;
@@ -218,7 +218,7 @@ public class SmokeTest implements ModInitializer {
 				if (t % 60 == 30) {
 					for (ServerPlayer p : players) {
 						g.onChat(p, t % 120 == 30 ? "piedra" : "casa");
-						g.onChat(p, "create");
+						g.onChat(p, "zombi");
 					}
 				}
 			}
@@ -227,12 +227,26 @@ public class SmokeTest implements ModInitializer {
 
 	private void testItemsAndMobs(ServerLevel level) {
 		ServerPlayer a = players.get(0);
-		for (var item : new net.minecraft.world.item.Item[]{ModItems.SWAP_WAND, ModItems.FAKE_TOTEM, ModItems.REVOLVER, ModItems.MURDER_KNIFE, ModItems.VOTE_EPIC}) {
+		for (var item : new net.minecraft.world.item.Item[]{ModItems.SWAP_WAND, ModItems.FAKE_TOTEM, ModItems.REVOLVER, ModItems.MURDER_KNIFE,
+			ModItems.VOTE_EPIC, ModItems.GAME_REMOTE, ModItems.SLIME_TOY, ModItems.POP_IT, ModItems.BUBBLE_WRAP, ModItems.CURSED_MIRROR,
+			ModItems.PANUELO, ModItems.FIDGET_SPINNER, ModItems.ASMR_KEYBOARD, ModItems.VOLANTIN, ModItems.TROMPO}) {
 			a.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(item));
 			item.use(level, a, InteractionHand.MAIN_HAND);
+			item.onUseTick(level, a, a.getMainHandItem(), 72000 - 200);
+			a.stopUsingItem();
 			LOG.info("SMOKE: ítem {} usado sin errores", item);
 		}
-		for (EntityType<?> type : List.of(ModEntities.WATCHER, ModEntities.GLITCH_DOUBLE, ModEntities.SCREAMING_CHICKEN)) {
+		for (var food : new net.minecraft.world.item.Item[]{ModItems.CURSED_COOKIE, ModItems.COMPLETO, ModItems.EMPANADA, ModItems.SOPAIPILLA, ModItems.MOTE_CON_HUESILLO}) {
+			food.finishUsingItem(new ItemStack(food), level, a);
+			LOG.info("SMOKE: comida {} consumida sin errores", food);
+		}
+		List<EntityType<?>> types = new ArrayList<>();
+		for (EntityType<?> t : net.minecraft.core.registries.BuiltInRegistries.ENTITY_TYPE) {
+			if (net.minecraft.core.registries.BuiltInRegistries.ENTITY_TYPE.getKey(t).getNamespace().equals("tukigames")) {
+				types.add(t);
+			}
+		}
+		for (EntityType<?> type : types) {
 			Entity e = type.create(level, EntitySpawnReason.SPAWN_ITEM_USE);
 			if (e == null) {
 				failures++;

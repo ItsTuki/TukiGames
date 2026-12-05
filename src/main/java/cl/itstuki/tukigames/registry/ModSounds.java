@@ -14,6 +14,14 @@ public final class ModSounds {
 	public static final SoundEvent BONK = register("bonk");
 	public static final SoundEvent REVOLVER_SHOT = register("revolver_shot");
 	public static final SoundEvent CORRECT = register("correct");
+	public static final SoundEvent SPINNER = register("spinner");
+	public static final SoundEvent KEY_CLICK = register("key_click");
+	public static final SoundEvent SLIME_SQUISH = register("slime_squish");
+	public static final SoundEvent POP = register("pop");
+	public static final SoundEvent BUBBLE_POP = register("bubble_pop");
+	public static final SoundEvent BRAINROT_JINGLE = register("brainrot_jingle");
+	public static final SoundEvent TOAST_POP = register("toast_pop");
+	public static final SoundEvent BARK = register("bark");
 
 	private static SoundEvent register(String name) {
 		Identifier id = TukiGames.id(name);

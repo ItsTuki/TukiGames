@@ -40,5 +40,53 @@
     "sounds": [
       "tukigames:correct"
     ]
+  },
+  "spinner": {
+    "subtitle": "subtitles.tukigames.spinner",
+    "sounds": [
+      "tukigames:spinner"
+    ]
+  },
+  "key_click": {
+    "subtitle": "subtitles.tukigames.key_click",
+    "sounds": [
+      "tukigames:key_click"
+    ]
+  },
+  "slime_squish": {
+    "subtitle": "subtitles.tukigames.slime_squish",
+    "sounds": [
+      "tukigames:slime_squish"
+    ]
+  },
+  "pop": {
+    "subtitle": "subtitles.tukigames.pop",
+    "sounds": [
+      "tukigames:pop"
+    ]
+  },
+  "bubble_pop": {
+    "subtitle": "subtitles.tukigames.bubble_pop",
+    "sounds": [
+      "tukigames:bubble_pop"
+    ]
+  },
+  "brainrot_jingle": {
+    "subtitle": "subtitles.tukigames.brainrot_jingle",
+    "sounds": [
+      "tukigames:brainrot_jingle"
+    ]
+  },
+  "toast_pop": {
+    "subtitle": "subtitles.tukigames.toast_pop",
+    "sounds": [
+      "tukigames:toast_pop"
+    ]
+  },
+  "bark": {
+    "subtitle": "subtitles.tukigames.bark",
+    "sounds": [
+      "tukigames:bark"
+    ]
   }
 }

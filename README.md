@@ -1,6 +1,6 @@
 # TukiGames
 
-Mod de **Fabric para Minecraft 26.3** con 9 minijuegos pensados para grabar videos con amigos, más mobs y objetos propios con texturas, modelos y sonidos originales.
+Mod de **Fabric para Minecraft 26.3** con 9 minijuegos pensados para grabar videos con amigos, un menú para manejarlo todo sin comandos, y mobs y objetos propios (de misterio, brainrot, cursed, ASMR y chilenos) con texturas, modelos y sonidos originales.
 
 - Las arenas se generan solas en el cielo, sobre quien inicia la partida. Al terminar, todo vuelve a quedar como estaba.
 - Cada jugador recupera su inventario, su posición y su modo de juego al final.
@@ -10,9 +10,19 @@ Mod de **Fabric para Minecraft 26.3** con 9 minijuegos pensados para grabar vide
 
 1. Instala **Fabric Loader 0.20.1** (o más nuevo) para Minecraft **26.3**.
 2. Copia en la carpeta `mods`:
-   - `tukigames-1.0.0.jar`
+   - `tukigames-1.1.0.jar`
    - [Fabric API](https://modrinth.com/mod/fabric-api) `0.167.0+26.3` (o más nuevo)
-3. **Todos** los jugadores necesitan el mod, porque tiene ítems, bloques y mobs propios. Sirve en un servidor dedicado, en un mundo LAN o en un singleplayer.
+3. **Todos** los jugadores necesitan el mod, porque tiene ítems, bloques, mobs y un menú propios. Sirve en un servidor dedicado, en un mundo LAN o en un singleplayer.
+
+## Menú (sin comandos)
+
+Aprieta **G** (se puede cambiar en Opciones → Controles → TukiGames) o usa el ítem **Control TukiGames**. Se abre un menú con:
+
+- un botón por minijuego (pasa el mouse encima para ver de qué se trata), con un casillero para el parámetro opcional;
+- **Aleatorio**, **Detener partida**, **Ver torneo** y **Reiniciar torneo**;
+- **Modo cámara**: activa o desactiva tu participación en las partidas.
+
+Por dentro, el menú usa los mismos comandos `/tg`, así que iniciar y detener partidas sigue requiriendo ser OP.
 
 ## Comandos
 
@@ -40,7 +50,7 @@ Mod de **Fabric para Minecraft 26.3** con 9 minijuegos pensados para grabar vide
 | `buildbattle` | Build Battle | 1 | minutos para construir (por defecto 5) | Todos construyen el mismo tema y después votan cada parcela, de 💩 a 👑. |
 | `murder` | Murder Mystery | 2 | radio de la zona (por defecto 45) | **Se juega donde estás parado.** Hay un asesino con cuchillo y un detective con revólver. Los inocentes juntan 10 Monedas Tuki para conseguir un revólver. |
 | `adivinabloque` | Adivina el Bloque | 1 | rondas (por defecto 10) | Un bloque gigante aparece muy de cerca y se va alejando y girando. Hay que escribir qué bloque es. |
-| `adivinamod` | Adivina el Mod | 1 | rondas (por defecto 8) | Si hay otros mods instalados, muestra un ítem de uno de ellos y hay que decir de qué mod es. Además trae trivia con pistas sobre mods famosos. |
+| `adivinamob` | Adivina el Mob | 1 | rondas (por defecto 10) | Aparece un mob gigante: primero sólo se ve su silueta brillante, después se escucha su sonido y al final se revela mientras gira y se achica. Hay que escribir su nombre. Incluye más de 70 mobs, también El Vigía, El Duplicado y el Pollo Gritón. |
 
 Ejemplos: `/tg iniciar tntrun 5`, `/tg iniciar escondite 60`, `/tg iniciar buildbattle 3`.
 
@@ -59,13 +69,59 @@ Ejemplos: `/tg iniciar tntrun 5`, `/tg iniciar escondite 60`, `/tg iniciar build
 | Votos (Caca, Meh, Bueno, Épico, Legendario) | Sirven para votar en el Build Battle |
 | Bloques: Frágil, Checkpoint, Meta, Arena de Juego | Sirven para armar tus propios mapas |
 
+### Meme / ASMR
+
+| Objeto | Efecto |
+|---|---|
+| Fidget Spinner | Con clic sostenido gira cada vez más rápido. A los 10 segundos da velocidad |
+| Teclado ASMR | Con clic sostenido: clack clack clack |
+| Slime Antiestrés · Pop It · Plástico de Burbujas | Hacen squish, pop y pop. El plástico trae 40 burbujas |
+
+### Cursed
+
+| Objeto | Efecto |
+|---|---|
+| Galleta Cursed | Al comerla te pasa algo random: mareo, levitación, brillar, oscuridad... |
+| Espejo Cursed | Tu reflejo (El Duplicado) se sale del espejo y te sigue 20 segundos |
+
+### Chile 🇨🇱
+
+| Objeto | Efecto |
+|---|---|
+| Completo Italiano | Da absorción. Además, con un completo te haces amigo de un Quiltro |
+| Empanada de Pino | Regenera vida... salvo que te toque la aceituna con cuesco |
+| Sopaipilla | Da velocidad |
+| Mote con Huesillo | Bebida: da resistencia al fuego |
+| Volantín | Con clic sostenido planeas hacia donde miras |
+| Trompo | Con clic sostenido baila |
+| Chupalla + traje de huaso | Chupalla, manta, pantalón y botas con espuelas (armadura que se ve puesta) |
+| Traje de huasa | Vestido floreado con delantal, falda y zapatos |
+| Pañuelo de Cueca | Rasgueo de guitarra al zapatear. Con 3 piezas del traje puestas da velocidad y salto |
+
 Todo está en la pestaña creativa **TukiGames**.
 
 ## Mobs (se invocan con su huevo)
 
+**Misterio:**
+
 - **El Vigía**: una figura alta y oscura de ojos celestes que brillan. Te mira desde lejos, susurra cosas en tu pantalla y a veces deja antorchas de almas cerca tuyo. Si lo miras fijo, desaparece. No ataca.
 - **El Duplicado**: una copia "corrupta" del jugador más cercano. Repite cada movimiento tuyo con 2 segundos de retraso, lleva en la mano lo mismo que tú y tiene tu nombre... casi igual. Si le pegas, se desvanece.
 - **Pollo Dorado Gritón**: grita cuando te acercas y, si lo dejas tocarte, **te roba lo que tengas en la mano**. Para recuperarlo hay que atraparlo. De vez en cuando suelta Monedas Tuki.
+
+**Brainrot (originales):**
+
+- **Pingüinini Tostadorini**: un pingüino con cuerpo de tostadora. Grita su nombre y te dispara pan tostado.
+- **Sapito Sandiatti**: un sapo de sandía con sombrero de copa. Baila cuando te acercas y, si le haces clic, te regala sandía.
+
+**Cursed:**
+
+- **Pollo Estirado**: pálido, de cuello larguísimo y ojos rojos. Te sigue en silencio y se congela cuando lo miras.
+- **Cubo Sonriente**: rebota hacia ti con una sonrisa de dientes humanos, se ríe y te oscurece la vista un rato. No hace daño.
+
+**Chilenos:**
+
+- **Quiltro**: perrito callejero. Dale un completo y se hace tu amigo: recibe un nombre (Cachupín, Firulais, Canela...), te sigue a todas partes y le ladra a los monstruos.
+- **Pudú**: el ciervo más chico del mundo. Es tímido y arranca si te acercas.
 
 Ninguno aparece solo en el mundo: sólo salen de sus huevos.
 
